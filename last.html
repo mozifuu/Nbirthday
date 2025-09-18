@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sticky Note on Wall</title>
+<style>
+  body {
+    margin: 0;
+    background: #f2e8d5; 
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 50px 0;
+  }
+
+.sticky-note {
+    position: relative;
+    width: 30%;
+    background: #fff7a2;
+    box-shadow: 4px 6px 12px rgba(0,0,0,0.2);
+    border: 1px solid #898256;
+    border-radius: 12px;
+    padding: 20px;
+    color: #5a4b00;
+    font-size: 1rem;
+    line-height: 1.5;
+    font-weight: bold;
+    z-index: 5;
+    margin-top: 50px;
+    transform: rotate(-5deg);
+
+clip-path: polygon(
+  72px 0%,      /* titik di sisi atas, 20px dari kiri */
+  130% 0%,      /* pojok kanan atas */
+  130% 130%,    /* pojok kanan bawah */
+  0% 100%,      /* pojok kiri bawah */
+  0% 72px       /* 20px dari bawah di sisi kiri */
+);
+
+    box-shadow:
+      4px 6px 12px rgba(0,0,0,0.2),
+      inset -10px 10px 15px rgba(255 255 255 / 0.4);
+}
+
+.sticky-note::before {
+  content: "";
+  position: absolute;
+  border-radius: 0 0 12px;
+  top: 0;
+  left: 0;
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, transparent 50%, #d4c565 50%);
+  border-top-left-radius: 12px;
+  box-shadow: inset 5px -8px 10px rgba(0, 0, 0, 0.425);
+  pointer-events: none;
+  z-index: 6;
+}
+
+  .sticker {
+    position: absolute;
+    text-align: center;
+    padding: 10px;
+    font-size: 4.5rem;
+    user-select: none;
+  }
+  .sticker1 {
+    top: 100px;
+    left: 10%;
+    color: red;
+    transform: rotate(-8deg);
+  }
+  .sticker2 {
+    top: 150px;
+    right: 15%;
+    color: blue;
+    transform: rotate(10deg);
+  }
+  .sticker3 {
+    bottom: 100px;
+    left: 15%;
+    color: yellow;
+    transform: rotate(5deg);
+  }
+  .sticker4 {
+    bottom: 100px;
+    right: 10%;
+    color: green;
+    transform: rotate(-12deg);
+  }
+</style>
+</head>
+<body>
+  <div class="sticky-note">
+    <br>
+    <br>
+    <p>Last letter...</p>
+    <p>Thank you for being my friend until now, with all the sad and happy stories, 
+    I hope we can still communicate after graduation!🫂 Stay enthusiastic about what you want to achieve. 
+    Don't ever change except for a bad attitude. <br> Once again, I hope you like this little gift :)</p>
+    <p>✍️from, fine shyt (wkwkwk)</p>
+    <br>
+  </div>
+  <div class="sticker sticker1">😎</div>
+  <div class="sticker sticker2">✨</div>
+  <div class="sticker sticker3">🤩</div>
+  <div class="sticker sticker4">💪</div>
+</body>
+</html>
